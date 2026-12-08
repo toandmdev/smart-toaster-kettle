@@ -1,4 +1,6 @@
-// What Your Smart Toaster Thinks. Writes one line to /output/entry.txt.
+// What Your Smart Toaster Thinks: a smart toaster's secret thought about its owner.
+// The punch sits in the last words: the toaster noticed the second, lighter slice,
+// and it only told the kettle. Writes the one line to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
